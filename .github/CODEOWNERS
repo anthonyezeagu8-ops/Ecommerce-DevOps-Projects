@@ -1,0 +1,33 @@
+
+# =============================================================================
+# CODEOWNERS
+# Order matters: the LAST matching pattern takes precedence.
+#
+# Repository owner: @anthonyeagu8-ops
+# Personal repository: all ownership assigned to the repository owner.
+# =============================================================================
+
+# Default owner: applies to anything not matched below
+*                               @anthonyeagu8-ops
+
+# Application code
+/ecommerce-backend/             @anthonyeagu8-ops
+/frontend/                      @anthonyeagu8-ops
+
+# Infrastructure and delivery pipeline: DevOps ownership
+/infra/                         @anthonyeagu8-ops
+/.github/                       @anthonyeagu8-ops
+/docker-compose.yml             @anthonyeagu8-ops
+/Makefile                       @anthonyeagu8-ops
+**/Dockerfile                   @anthonyeagu8-ops
+**/.dockerignore                @anthonyeagu8-ops
+
+# Security-sensitive files: security review ownership
+/SECURITY.md                    @anthonyeagu8-ops
+/.gitleaks.toml                 @anthonyeagu8-ops
+/.github/CODEOWNERS             @anthonyeagu8-ops
+/.github/workflows/             @anthonyeagu8-ops
+/infra/bootstrap/               @anthonyeagu8-ops
+/infra/modules/security-baseline/ @anthonyeagu8-ops
+/infra/modules/waf/             @anthonyeagu8-ops
+/infra/modules/secrets/         @anthonyeagu8-ops
